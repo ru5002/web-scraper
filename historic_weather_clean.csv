@@ -1,0 +1,4 @@
+DateTime,Temperature,Humidity,Pressure
+"8 Sep, 11:30",30 °C,"97% (9 Sep, 05:30)","1011 mbar (9 Sep, 05:30)"
+"14 Sep, 05:30",20 °C,"59% (8 Sep, 11:30)","1005 mbar (8 Sep, 17:30)"
+,25 °C,79%,1009 mbar
